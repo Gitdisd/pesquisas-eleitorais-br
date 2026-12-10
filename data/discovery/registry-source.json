@@ -1,8 +1,8 @@
 {
   "version": 7,
   "status": "resolved",
-  "started_at": "2026-12-09T16:25:56.298Z",
-  "completed_at": "2026-12-09T16:25:58.887Z",
+  "started_at": "2026-12-10T06:47:21.022Z",
+  "completed_at": "2026-12-10T06:47:22.910Z",
   "selected_source": "tse-ckan",
   "trust": "official",
   "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
