@@ -1,15 +1,15 @@
 {
-  "ran_at": "2026-12-13T13:13:45.714Z",
+  "ran_at": "2026-12-14T04:59:48.662Z",
   "watermark": "2026-09-21",
   "sources": 22,
-  "candidate_links": 410,
+  "candidate_links": 411,
   "pages_fetched": 60,
   "verified_new": 0,
   "staged_verified_new": 0,
   "staging_size": 1,
   "inbox_new": 58,
   "skipped_old": 1,
-  "fetch_errors": 8,
+  "fetch_errors": 10,
   "source_health": [
     {
       "source_id": "gnews-presidencial",
@@ -511,7 +511,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-13T13:13:01.796Z"
+      "found_at": "2026-12-14T04:59:15.037Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-recortes.ghtml",
@@ -519,7 +519,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-13T13:13:02.293Z"
+      "found_at": "2026-12-14T04:59:15.432Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-rejeicao.ghtml",
@@ -527,7 +527,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-13T13:13:02.634Z"
+      "found_at": "2026-12-14T04:59:15.753Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/quaest-2o-turno-votos-validos.ghtml",
@@ -535,7 +535,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-13T13:13:02.929Z"
+      "found_at": "2026-12-14T04:59:16.032Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro.ghtml",
@@ -543,8 +543,8 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-13T13:13:03.308Z"
+      "found_at": "2026-12-14T04:59:16.374Z"
     }
   ],
-  "meta_last_check_at": "2026-12-13T13:13:45.715Z"
+  "meta_last_check_at": "2026-12-14T04:59:48.663Z"
 }
