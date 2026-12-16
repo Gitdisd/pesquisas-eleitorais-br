@@ -1,16 +1,16 @@
 {
   "version": 7,
   "status": "resolved",
-  "started_at": "2026-12-16T08:01:39.010Z",
-  "completed_at": "2026-12-16T08:01:41.518Z",
+  "started_at": "2026-12-16T18:53:21.840Z",
+  "completed_at": "2026-12-16T18:53:23.892Z",
   "selected_source": "tse-ckan",
   "trust": "official",
   "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
   "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
   "normalized_kind": "national-presidential-protocol-inventory",
   "original_kind": "zip",
-  "bytes": 6197038,
-  "sha256": "b72a96958897b9cb04a523c2eb4ebbd325e5790038773c0e6ddbbbc727d5524c",
+  "bytes": 6186542,
+  "sha256": "0d353f338963fe079338fa0003cdd38f000ebf6853c4f830596624a2618fa278",
   "attempts": [
     {
       "stage": "ckan_discovery",
@@ -25,8 +25,8 @@
       "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
       "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
       "kind": "zip",
-      "bytes": 6197038,
-      "sha256": "b72a96958897b9cb04a523c2eb4ebbd325e5790038773c0e6ddbbbc727d5524c"
+      "bytes": 6186542,
+      "sha256": "0d353f338963fe079338fa0003cdd38f000ebf6853c4f830596624a2618fa278"
     }
   ]
 }
