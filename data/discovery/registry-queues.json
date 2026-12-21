@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T14:57:09.927Z",
+  "generated_at": "2026-12-21T22:32:44.832Z",
   "scope": "TSE registry scan",
   "queues": {
     "national_president": {
@@ -1425,7 +1425,7 @@
     }
   },
   "source_rows": {
-    "lines": 70673,
+    "lines": 1404,
     "candidate_rows": 1404,
     "presidential_rows": 1404,
     "national_rows": 1404,
