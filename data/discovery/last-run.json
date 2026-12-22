@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-12-22T11:24:16.730Z",
+  "ran_at": "2026-12-22T19:12:32.028Z",
   "watermark": "2026-09-21",
   "sources": 22,
-  "candidate_links": 406,
+  "candidate_links": 410,
   "pages_fetched": 60,
   "verified_new": 0,
   "staged_verified_new": 0,
@@ -511,7 +511,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T11:23:48.715Z"
+      "found_at": "2026-12-22T19:11:53.270Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-recortes.ghtml",
@@ -519,7 +519,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T11:23:49.119Z"
+      "found_at": "2026-12-22T19:11:53.706Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-rejeicao.ghtml",
@@ -527,7 +527,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T11:23:49.477Z"
+      "found_at": "2026-12-22T19:11:54.128Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/quaest-2o-turno-votos-validos.ghtml",
@@ -535,7 +535,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T11:23:49.788Z"
+      "found_at": "2026-12-22T19:11:54.489Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro.ghtml",
@@ -543,8 +543,8 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T11:23:50.079Z"
+      "found_at": "2026-12-22T19:11:55.015Z"
     }
   ],
-  "meta_last_check_at": "2026-12-22T11:24:16.731Z"
+  "meta_last_check_at": "2026-12-22T19:12:32.029Z"
 }
