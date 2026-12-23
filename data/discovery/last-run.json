@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-22T19:12:32.028Z",
+  "ran_at": "2026-12-23T00:23:24.532Z",
   "watermark": "2026-09-21",
   "sources": 22,
   "candidate_links": 410,
@@ -511,7 +511,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T19:11:53.270Z"
+      "found_at": "2026-12-23T00:22:55.871Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-recortes.ghtml",
@@ -519,7 +519,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T19:11:53.706Z"
+      "found_at": "2026-12-23T00:22:56.232Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-rejeicao.ghtml",
@@ -527,7 +527,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T19:11:54.128Z"
+      "found_at": "2026-12-23T00:22:56.535Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/quaest-2o-turno-votos-validos.ghtml",
@@ -535,7 +535,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T19:11:54.489Z"
+      "found_at": "2026-12-23T00:22:56.848Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro.ghtml",
@@ -543,8 +543,8 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-22T19:11:55.015Z"
+      "found_at": "2026-12-23T00:22:57.042Z"
     }
   ],
-  "meta_last_check_at": "2026-12-22T19:12:32.029Z"
+  "meta_last_check_at": "2026-12-23T00:23:24.534Z"
 }
