@@ -1,32 +1,32 @@
 {
   "version": 7,
   "status": "resolved",
-  "started_at": "2026-12-24T16:23:41.342Z",
-  "completed_at": "2026-12-24T16:23:43.908Z",
-  "selected_source": "tse-ckan",
-  "trust": "official",
-  "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
-  "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
+  "started_at": "2026-12-24T21:57:56.770Z",
+  "completed_at": "2026-12-24T21:57:58.360Z",
+  "selected_source": "afos-hf-mirror",
+  "trust": "secondary",
+  "requested_url": "https://huggingface.co/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/resolve/main/polls/tse-registry.csv?download=true",
+  "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/9ba5a94649f60fc34a43d476690a1af0b7684d01/polls%2Ftse-registry.csv?download=true&etag=%22ab4fc9b492cd9b252c881c1eaf6dae3ba75cfcf0%22",
   "normalized_kind": "national-presidential-protocol-inventory",
-  "original_kind": "zip",
-  "bytes": 6147003,
-  "sha256": "cd419c7e9da85da9df6f0b89070c4372095aaa4e5219958de17a29455d3c5c25",
+  "original_kind": "csv",
+  "bytes": 6720978,
+  "sha256": "5d276e0dfd6811c5a2ff6367d9c05e9275563f5741372ce5d1d58d81c30373a8",
   "attempts": [
     {
       "stage": "ckan_discovery",
-      "status": "ok",
-      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip"
+      "status": "failed",
+      "error": "HTTP 403"
     },
     {
       "stage": "download",
       "status": "ok",
-      "source": "tse-ckan",
-      "trust": "official",
-      "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
-      "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
-      "kind": "zip",
-      "bytes": 6147003,
-      "sha256": "cd419c7e9da85da9df6f0b89070c4372095aaa4e5219958de17a29455d3c5c25"
+      "source": "afos-hf-mirror",
+      "trust": "secondary",
+      "requested_url": "https://huggingface.co/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/resolve/main/polls/tse-registry.csv?download=true",
+      "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/9ba5a94649f60fc34a43d476690a1af0b7684d01/polls%2Ftse-registry.csv?download=true&etag=%22ab4fc9b492cd9b252c881c1eaf6dae3ba75cfcf0%22",
+      "kind": "csv",
+      "bytes": 6720978,
+      "sha256": "5d276e0dfd6811c5a2ff6367d9c05e9275563f5741372ce5d1d58d81c30373a8"
     }
   ]
 }
