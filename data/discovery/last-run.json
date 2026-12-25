@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-12-24T21:57:55.653Z",
+  "ran_at": "2026-12-25T02:27:22.110Z",
   "watermark": "2026-09-21",
   "sources": 22,
-  "candidate_links": 415,
+  "candidate_links": 411,
   "pages_fetched": 60,
   "verified_new": 0,
   "staged_verified_new": 0,
@@ -14,8 +14,8 @@
     {
       "source_id": "gnews-presidencial",
       "attempts": 8,
-      "successes": 8,
-      "failures": 0,
+      "successes": 7,
+      "failures": 1,
       "statuses": [
         {
           "url": "https://news.google.com/rss/search?q=pesquisa+eleitoral+presidente+2026&hl=pt-BR&gl=BR&ceid=BR:pt-419",
@@ -49,7 +49,7 @@
         },
         {
           "url": "https://news.google.com/rss/search?q=pesquisa+PoderData+2026&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-          "status": 200,
+          "status": 429,
           "error": null
         },
         {
@@ -269,8 +269,8 @@
     {
       "source_id": "ideia",
       "attempts": 3,
-      "successes": 2,
-      "failures": 1,
+      "successes": 3,
+      "failures": 0,
       "statuses": [
         {
           "url": "https://www.gazetadopovo.com.br/eleicoes/2026/pesquisa-eleitoral-2026/",
@@ -284,8 +284,8 @@
         },
         {
           "url": "https://ideia.com.br/",
-          "status": null,
-          "error": "fetch failed"
+          "status": 200,
+          "error": null
         }
       ],
       "redundancy_ok": true,
@@ -511,7 +511,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-24T21:57:34.067Z"
+      "found_at": "2026-12-25T02:26:46.923Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-recortes.ghtml",
@@ -519,7 +519,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-24T21:57:34.366Z"
+      "found_at": "2026-12-25T02:26:47.323Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-rejeicao.ghtml",
@@ -527,7 +527,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-24T21:57:34.695Z"
+      "found_at": "2026-12-25T02:26:47.635Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/quaest-2o-turno-votos-validos.ghtml",
@@ -535,7 +535,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-24T21:57:34.973Z"
+      "found_at": "2026-12-25T02:26:48.049Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro.ghtml",
@@ -543,8 +543,8 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2026-12-24T21:57:35.310Z"
+      "found_at": "2026-12-25T02:26:48.384Z"
     }
   ],
-  "meta_last_check_at": "2026-12-24T21:57:55.654Z"
+  "meta_last_check_at": "2026-12-25T02:27:22.112Z"
 }
