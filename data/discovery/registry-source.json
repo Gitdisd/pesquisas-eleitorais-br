@@ -1,8 +1,8 @@
 {
   "version": 7,
   "status": "resolved",
-  "started_at": "2026-12-25T22:47:05.258Z",
-  "completed_at": "2026-12-25T22:47:06.707Z",
+  "started_at": "2026-12-26T02:55:27.396Z",
+  "completed_at": "2026-12-26T02:55:29.056Z",
   "selected_source": "afos-hf-mirror",
   "trust": "secondary",
   "requested_url": "https://huggingface.co/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/resolve/main/polls/tse-registry.csv?download=true",
