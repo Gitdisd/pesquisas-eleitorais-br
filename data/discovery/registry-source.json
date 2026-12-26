@@ -1,32 +1,32 @@
 {
   "version": 7,
   "status": "resolved",
-  "started_at": "2026-12-26T02:55:27.396Z",
-  "completed_at": "2026-12-26T02:55:29.056Z",
-  "selected_source": "afos-hf-mirror",
-  "trust": "secondary",
-  "requested_url": "https://huggingface.co/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/resolve/main/polls/tse-registry.csv?download=true",
-  "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/9ba5a94649f60fc34a43d476690a1af0b7684d01/polls%2Ftse-registry.csv?download=true&etag=%22ab4fc9b492cd9b252c881c1eaf6dae3ba75cfcf0%22",
+  "started_at": "2026-12-26T09:45:31.249Z",
+  "completed_at": "2026-12-26T09:45:33.391Z",
+  "selected_source": "tse-ckan",
+  "trust": "official",
+  "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
+  "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
   "normalized_kind": "national-presidential-protocol-inventory",
-  "original_kind": "csv",
-  "bytes": 6720978,
-  "sha256": "5d276e0dfd6811c5a2ff6367d9c05e9275563f5741372ce5d1d58d81c30373a8",
+  "original_kind": "zip",
+  "bytes": 6171902,
+  "sha256": "75a529f19904e6a5eb4aa28c01ab38173167dcc0c29cb146244be46f47792457",
   "attempts": [
     {
       "stage": "ckan_discovery",
-      "status": "failed",
-      "error": "HTTP 403"
+      "status": "ok",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip"
     },
     {
       "stage": "download",
       "status": "ok",
-      "source": "afos-hf-mirror",
-      "trust": "secondary",
-      "requested_url": "https://huggingface.co/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/resolve/main/polls/tse-registry.csv?download=true",
-      "resolved_url": "https://huggingface.co/api/resolve-cache/datasets/AFOS-Analytics1/brazil-2026-electoral-divergence/9ba5a94649f60fc34a43d476690a1af0b7684d01/polls%2Ftse-registry.csv?download=true&etag=%22ab4fc9b492cd9b252c881c1eaf6dae3ba75cfcf0%22",
-      "kind": "csv",
-      "bytes": 6720978,
-      "sha256": "5d276e0dfd6811c5a2ff6367d9c05e9275563f5741372ce5d1d58d81c30373a8"
+      "source": "tse-ckan",
+      "trust": "official",
+      "requested_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
+      "resolved_url": "https://cdn.tse.jus.br/estatistica/sead/odsele/pesquisa_eleitoral/pesquisa_eleitoral_2026.zip",
+      "kind": "zip",
+      "bytes": 6171902,
+      "sha256": "75a529f19904e6a5eb4aa28c01ab38173167dcc0c29cb146244be46f47792457"
     }
   ]
 }
