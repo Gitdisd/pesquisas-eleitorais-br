@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generated_at": "2026-12-31T07:55:30.464Z",
+  "generated_at": "2026-12-31T16:19:38.259Z",
   "identity_key": "tse_protocol|scenario|geo; fallback institute|fieldwork_start|fieldwork_end|scenario|geo",
   "base_polls": 240,
   "supplemental_rows": 36,
