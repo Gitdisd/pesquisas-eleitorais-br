@@ -1,15 +1,15 @@
 {
-  "ran_at": "2027-01-01T20:49:49.971Z",
+  "ran_at": "2027-01-02T01:57:04.638Z",
   "watermark": "2026-09-21",
   "sources": 22,
-  "candidate_links": 387,
+  "candidate_links": 405,
   "pages_fetched": 60,
   "verified_new": 0,
   "staged_verified_new": 0,
   "staging_size": 1,
-  "inbox_new": 56,
+  "inbox_new": 57,
   "skipped_old": 1,
-  "fetch_errors": 9,
+  "fetch_errors": 8,
   "source_health": [
     {
       "source_id": "gnews-presidencial",
@@ -109,13 +109,13 @@
     {
       "source_id": "wikipedia-polling-2026",
       "attempts": 2,
-      "successes": 0,
-      "failures": 2,
+      "successes": 1,
+      "failures": 1,
       "statuses": [
         {
           "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2026_Brazilian_presidential_election",
-          "status": null,
-          "error": "timeout"
+          "status": 200,
+          "error": null
         },
         {
           "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_do_Brasil_em_2026",
@@ -123,8 +123,8 @@
           "error": null
         }
       ],
-      "redundancy_ok": false,
-      "fully_failed": true
+      "redundancy_ok": true,
+      "fully_failed": false
     },
     {
       "source_id": "datafolha-folha",
@@ -511,7 +511,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2027-01-01T20:49:25.033Z"
+      "found_at": "2027-01-02T01:56:37.471Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-recortes.ghtml",
@@ -519,7 +519,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2027-01-01T20:49:25.364Z"
+      "found_at": "2027-01-02T01:56:37.797Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro-rejeicao.ghtml",
@@ -527,7 +527,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2027-01-01T20:49:25.680Z"
+      "found_at": "2027-01-02T01:56:38.123Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/quaest-2o-turno-votos-validos.ghtml",
@@ -535,7 +535,7 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Quaest",
       "published_date": "2026-10-24",
-      "found_at": "2027-01-01T20:49:26.024Z"
+      "found_at": "2027-01-02T01:56:38.458Z"
     },
     {
       "url": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/24/datafolha-presidente-24-outubro.ghtml",
@@ -543,8 +543,8 @@
       "reason": "incomplete_extract:no_fieldwork,no_moe",
       "institute": "Datafolha",
       "published_date": "2026-10-24",
-      "found_at": "2027-01-01T20:49:26.217Z"
+      "found_at": "2027-01-02T01:56:38.866Z"
     }
   ],
-  "meta_last_check_at": "2027-01-01T20:49:49.973Z"
+  "meta_last_check_at": "2027-01-02T01:57:04.642Z"
 }
